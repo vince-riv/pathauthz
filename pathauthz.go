@@ -8,10 +8,10 @@ import (
 
 // Config holds the plugin configuration.
 type Config struct {
-	BasePath      string   `json:"basePath,omitempty"`     // Configurable base path (e.g., "/v2")
-	UserHeader    string   `json:"userHeader,omitempty"`   // Name of the header that contains the authenticated user
-	SuperUsers    []string `json:superUsers,omitempty"`    // List of users who can write to all paths
-	ReadOnlyUsers []string `json:readonlyUsers,omitempty"` // List of users can only read
+	BasePath      string   `json:"basePath,omitempty"`      // Configurable base path (e.g., "/v2")
+	UserHeader    string   `json:"userHeader,omitempty"`    // Name of the header that contains the authenticated user
+	SuperUsers    []string `json:"superUsers,omitempty"`    // List of users who can write to all paths
+	ReadOnlyUsers []string `json:"readonlyUsers,omitempty"` // List of users can only read
 }
 
 // CreateConfig creates the default plugin configuration.
